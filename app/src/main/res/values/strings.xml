@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">game</string>
+    <string name="str_devinez">Devinez</string>
+    <string name="str_game">Game</string>
+    <string name="str_nombre">nombre</string>
+    <string name="str_score">Score</string>
+    <string name="str_indication">textViewIndication</string>
+    <string name="valeur_sup_rieur">Valeur supérieur</string>
+    <string name="valeur_inf_rieur">Valeur Inférieur</string>
+    <string name="bravo">Bravo</string>
+    <string name="valeur_vide">Veuillez entrer un nombre</string>
+</resources>
